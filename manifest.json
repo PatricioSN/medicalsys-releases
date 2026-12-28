@@ -5,7 +5,7 @@
   "channel": "main",
   "release_tag": "v1.1.0",
   "asset_name": "AssistenteMedicalsys.exe",
-  "asset_sha256": "",
+  "asset_sha256": "20eb9e2b54647ca37054993d32401d40161ba1a408a421f76c48b2c849f372e8",
   "status_text": "Serviço temporariamente indisponível. Acione o suporte.",
   "banner": "",
   "excluded_nodes": []
