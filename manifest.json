@@ -1,11 +1,11 @@
 {
   "active": true,
   "min_compat": "1.1.2",
-  "schema_rev": "1.1.2",
+  "schema_rev": "1.2.0",
   "channel": "main",
-  "release_tag": "v1.1.2",
+  "release_tag": "v1.2.0",
   "asset_name": "AssistenteMedicalsys.exe",
-  "asset_sha256": "0e2fa98546f1d405aa3cce4156d35f59ac8e02c00a037f12853532fbab543414",
+  "asset_sha256": "5f5b1f3d0b33fdaeb705c7b2059f4d568f879f9a414318f4b4712abdced5a4a1",
   "status_text": "Serviço temporariamente indisponível. Acione o suporte.",
   "banner": "",
   "excluded_nodes": []
